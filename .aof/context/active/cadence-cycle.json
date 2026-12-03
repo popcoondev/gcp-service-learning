@@ -1,6 +1,6 @@
 {
   "cycle_type": "cadence-cycle",
-  "recorded_at": "2026-12-02T08:36:34.265Z",
+  "recorded_at": "2026-12-03T11:07:23.307Z",
   "timing_state": "due-now",
   "cycle_state": "tick-executed",
   "reason": "Open task triage freshness exceeded the 24-hour cadence threshold. Current cadence guidance does not require follow-through beyond normal monitoring.",
