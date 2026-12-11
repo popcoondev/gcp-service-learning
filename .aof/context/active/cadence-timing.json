@@ -1,13 +1,13 @@
 {
   "timing_type": "cadence-timing",
-  "recorded_at": "2026-12-10T09:17:18.805Z",
+  "recorded_at": "2026-12-11T03:08:19.958Z",
   "timing_state": "not-due",
   "reason": "Cadence surfaces are fresh enough; no self-start is required right now.",
   "stale_after_hours": 24,
   "last_alignment_pulse_at": "2026-06-03T01:03:01.341Z",
   "last_framework_self_audit_at": "2026-06-03T01:03:16.758Z",
-  "last_cadence_tick_at": "2026-12-09T20:22:12.511Z",
-  "latest_open_task_triaged_at": "2026-12-09T20:22:12.509Z",
+  "last_cadence_tick_at": "2026-12-11T03:08:19.954Z",
+  "latest_open_task_triaged_at": "2026-12-11T03:08:19.952Z",
   "source_session_id": null,
   "source_decision_record_id": null
 }
